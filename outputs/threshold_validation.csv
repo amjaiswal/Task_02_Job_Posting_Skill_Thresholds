@@ -1,0 +1,51 @@
+Student_ID,Student_Name,Best_Job_ID,Best_Job_Title,Match_Score,Eligibility,Reason
+S101,Aarav Sharma,J213,AI Consultant,99.64,Not Eligible,"Failed Skills -> SQL: 76 < 78, Deep_Learning: 79 < 80, Communication: 90 < 92"
+S102,Priya Verma,J220,AI Product Engineer,98.63,Not Eligible,Failed Skills -> Communication: 88 < 90
+S103,Rohan Gupta,J213,AI Consultant,96.69,Not Eligible,"Failed Skills -> Python: 72 < 87, SQL: 68 < 78, Machine_Learning: 70 < 84, Deep_Learning: 65 < 80, Data_Analysis: 75 < 82, Communication: 80 < 92"
+S104,Neha Patel,J220,AI Product Engineer,99.07,Not Eligible,"Failed Skills -> Python: 83 < 86, SQL: 79 < 81, Machine_Learning: 81 < 85, Deep_Learning: 76 < 80"
+S105,Karan Singh,J220,AI Product Engineer,99.17,Not Eligible,"Failed Skills -> Python: 77 < 86, SQL: 74 < 81, Machine_Learning: 79 < 85, Deep_Learning: 73 < 80, Data_Analysis: 80 < 83, Communication: 85 < 90"
+S106,Ananya Joshi,J220,AI Product Engineer,98.9,Eligible,Student satisfies all required job skill thresholds.
+S107,Rahul Mehta,J212,BI Developer,87.33,Not Eligible,"Failed Skills -> Python: 69 < 75, SQL: 70 < 88, Data_Analysis: 71 < 90, Communication: 78 < 84"
+S108,Sneha Iyer,J220,AI Product Engineer,99.48,Eligible,Student satisfies all required job skill thresholds.
+S109,Vikram Shah,J220,AI Product Engineer,98.75,Not Eligible,"Failed Skills -> Python: 81 < 86, SQL: 77 < 81, Machine_Learning: 80 < 85, Deep_Learning: 75 < 80, Communication: 84 < 90"
+S110,Pooja Nair,J220,AI Product Engineer,99.05,Eligible,Student satisfies all required job skill thresholds.
+S111,Aditya Rao,J220,AI Product Engineer,99.03,Not Eligible,"Failed Skills -> Python: 75 < 86, SQL: 72 < 81, Machine_Learning: 74 < 85, Deep_Learning: 70 < 80, Data_Analysis: 78 < 83, Communication: 82 < 90"
+S112,Divya Kapoor,J220,AI Product Engineer,98.66,Not Eligible,Failed Skills -> Communication: 89 < 90
+S113,Arjun Malhotra,J220,AI Product Engineer,97.26,Not Eligible,"Failed Skills -> Python: 71 < 86, SQL: 69 < 81, Machine_Learning: 72 < 85, Deep_Learning: 68 < 80, Data_Analysis: 74 < 83, Communication: 79 < 90"
+S114,Ritika Jain,J220,AI Product Engineer,99.33,Not Eligible,"Failed Skills -> Python: 84 < 86, Machine_Learning: 83 < 85, Communication: 88 < 90"
+S115,Manish Kumar,J220,AI Product Engineer,98.8,Not Eligible,"Failed Skills -> Python: 79 < 86, SQL: 75 < 81, Machine_Learning: 77 < 85, Deep_Learning: 74 < 80, Data_Analysis: 81 < 83, Communication: 83 < 90"
+S116,Nisha Sharma,J220,AI Product Engineer,99.43,Eligible,Student satisfies all required job skill thresholds.
+S117,Sachin Yadav,J208,NLP Engineer,81.8,Not Eligible,"Failed Skills -> Python: 68 < 88, SQL: 65 < 75, Machine_Learning: 67 < 92, Deep_Learning: 63 < 90, Data_Analysis: 70 < 80, Communication: 76 < 78"
+S118,Kavya Reddy,J220,AI Product Engineer,99.06,Eligible,Student satisfies all required job skill thresholds.
+S119,Harsh Agarwal,J220,AI Product Engineer,99.13,Not Eligible,"Failed Skills -> Python: 82 < 86, SQL: 80 < 81, Machine_Learning: 81 < 85, Deep_Learning: 78 < 80, Communication: 86 < 90"
+S120,Megha Desai,J220,AI Product Engineer,99.18,Eligible,Student satisfies all required job skill thresholds.
+S121,Aakash Mishra,J220,AI Product Engineer,99.3,Not Eligible,"Failed Skills -> Python: 73 < 86, SQL: 70 < 81, Machine_Learning: 72 < 85, Deep_Learning: 69 < 80, Data_Analysis: 75 < 83, Communication: 81 < 90"
+S122,Simran Kaur,J220,AI Product Engineer,99.33,Eligible,Student satisfies all required job skill thresholds.
+S123,Yash Patil,J220,AI Product Engineer,98.84,Not Eligible,"Failed Skills -> Python: 76 < 86, SQL: 73 < 81, Machine_Learning: 75 < 85, Deep_Learning: 71 < 80, Data_Analysis: 79 < 83, Communication: 82 < 90"
+S124,Tanvi Kulkarni,J220,AI Product Engineer,99.2,Eligible,Student satisfies all required job skill thresholds.
+S125,Raj Verma,J220,AI Product Engineer,98.87,Not Eligible,"Failed Skills -> Python: 80 < 86, SQL: 78 < 81, Machine_Learning: 79 < 85, Deep_Learning: 76 < 80, Data_Analysis: 82 < 83, Communication: 84 < 90"
+S126,Anjali Gupta,J220,AI Product Engineer,99.31,Eligible,Student satisfies all required job skill thresholds.
+S127,Ayush Sharma,J220,AI Product Engineer,98.03,Not Eligible,"Failed Skills -> Python: 74 < 86, SQL: 71 < 81, Machine_Learning: 73 < 85, Deep_Learning: 70 < 80, Data_Analysis: 77 < 83, Communication: 80 < 90"
+S128,Komal Jain,J220,AI Product Engineer,99.45,Not Eligible,Failed Skills -> Communication: 89 < 90
+S129,Aman Tiwari,J220,AI Product Engineer,98.6,Not Eligible,"Failed Skills -> Python: 78 < 86, SQL: 75 < 81, Machine_Learning: 77 < 85, Deep_Learning: 73 < 80, Data_Analysis: 80 < 83, Communication: 82 < 90"
+S130,Isha Singh,J220,AI Product Engineer,99.09,Eligible,Student satisfies all required job skill thresholds.
+S131,Ritesh Das,J220,AI Product Engineer,97.09,Not Eligible,"Failed Skills -> Python: 70 < 86, SQL: 68 < 81, Machine_Learning: 69 < 85, Deep_Learning: 66 < 80, Data_Analysis: 73 < 83, Communication: 78 < 90"
+S132,Sonal Chawla,J220,AI Product Engineer,99.47,Eligible,Student satisfies all required job skill thresholds.
+S133,Deepak Yadav,J220,AI Product Engineer,98.6,Not Eligible,"Failed Skills -> Python: 81 < 86, SQL: 79 < 81, Machine_Learning: 80 < 85, Deep_Learning: 76 < 80, Communication: 84 < 90"
+S134,Muskan Arora,J220,AI Product Engineer,99.29,Eligible,Student satisfies all required job skill thresholds.
+S135,Nitin Sharma,J220,AI Product Engineer,98.96,Not Eligible,"Failed Skills -> Python: 72 < 86, SQL: 70 < 81, Machine_Learning: 71 < 85, Deep_Learning: 67 < 80, Data_Analysis: 74 < 83, Communication: 79 < 90"
+S136,Shreya Gupta,J220,AI Product Engineer,99.03,Eligible,Student satisfies all required job skill thresholds.
+S137,Rohit Jain,J220,AI Product Engineer,98.85,Not Eligible,"Failed Skills -> Python: 79 < 86, SQL: 76 < 81, Machine_Learning: 78 < 85, Deep_Learning: 74 < 80, Data_Analysis: 81 < 83, Communication: 83 < 90"
+S138,Aditi Mishra,J220,AI Product Engineer,99.25,Eligible,Student satisfies all required job skill thresholds.
+S139,Mohit Patel,J220,AI Product Engineer,99.25,Not Eligible,"Failed Skills -> Python: 75 < 86, SQL: 72 < 81, Machine_Learning: 74 < 85, Deep_Learning: 70 < 80, Data_Analysis: 77 < 83, Communication: 81 < 90"
+S140,Khushi Mehta,J220,AI Product Engineer,99.35,Eligible,Student satisfies all required job skill thresholds.
+S141,Akash Singh,J220,AI Product Engineer,99.03,Not Eligible,"Failed Skills -> Python: 77 < 86, SQL: 74 < 81, Machine_Learning: 76 < 85, Deep_Learning: 72 < 80, Data_Analysis: 79 < 83, Communication: 82 < 90"
+S142,Pallavi Rao,J220,AI Product Engineer,99.47,Eligible,Student satisfies all required job skill thresholds.
+S143,Varun Shah,J220,AI Product Engineer,99.02,Not Eligible,"Failed Skills -> Python: 80 < 86, SQL: 77 < 81, Machine_Learning: 79 < 85, Deep_Learning: 75 < 80, Data_Analysis: 82 < 83, Communication: 84 < 90"
+S144,Shruti Kapoor,J220,AI Product Engineer,99.32,Eligible,Student satisfies all required job skill thresholds.
+S145,Gaurav Kumar,J220,AI Product Engineer,98.16,Not Eligible,"Failed Skills -> Python: 71 < 86, SQL: 69 < 81, Machine_Learning: 70 < 85, Deep_Learning: 66 < 80, Data_Analysis: 73 < 83, Communication: 78 < 90"
+S146,Riya Sharma,J220,AI Product Engineer,99.39,Eligible,Student satisfies all required job skill thresholds.
+S147,Abhishek Joshi,J220,AI Product Engineer,98.76,Not Eligible,"Failed Skills -> Python: 82 < 86, SQL: 80 < 81, Machine_Learning: 81 < 85, Deep_Learning: 78 < 80, Communication: 85 < 90"
+S148,Ankita Verma,J220,AI Product Engineer,99.35,Eligible,Student satisfies all required job skill thresholds.
+S149,Sumit Gupta,J220,AI Product Engineer,98.99,Not Eligible,"Failed Skills -> Python: 74 < 86, SQL: 71 < 81, Machine_Learning: 73 < 85, Deep_Learning: 69 < 80, Data_Analysis: 76 < 83, Communication: 80 < 90"
+S150,Sakshi Nair,J220,AI Product Engineer,99.45,Eligible,Student satisfies all required job skill thresholds.
